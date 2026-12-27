@@ -1,0 +1,3 @@
+# Nomes demonstrativos inventados; não são uma lista oficial
+Z_ADMIN_DEMO
+SAP_ALL_DEMO
