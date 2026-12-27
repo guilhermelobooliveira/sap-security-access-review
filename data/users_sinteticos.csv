@@ -1,0 +1,7 @@
+username,full_name,locked,valid_to,last_logon,roles
+demo.inativo,Usuário fictício inativo,false,2027-12-31,2026-08-01,Z_USER_DEMO
+demo.bloqueado,Usuário fictício bloqueado,true,2027-12-31,2026-11-29,Z_USER_DEMO
+demo.admin,Usuário fictício role sensível,false,2027-12-31,2026-11-29,Z_ADMIN_DEMO;Z_USER_DEMO
+demo.normal,Usuário fictício sem sinais,false,2027-12-31,2026-11-29,Z_USER_DEMO
+demo.expirado,Usuário fictício expirado,false,2026-11-30,2026-11-29,
+demo.sem_login,Usuário fictício sem login,false,,,
